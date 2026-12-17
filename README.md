@@ -1,28 +1,7 @@
-┌──┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬──┐
-├──┼┤▼┼▼┼┼┼▼┼┼┼┼┤▼┼┼▼├┼┼┼┼┼┼┤▼├┼┼▼├┼┼▼├┼┼┼▼┼▼├┼──┤
-│  ││ ▼ ││▼ ││▼││ ▼│ │▼││▼│▼│ │▼│ │▼│ │▼││ ▼ ││  │
-│  │▼   │▼  ▼│ │▼  ▼ │ │▼ ▼ │ ▼ │ ▼ ▼ │ │▼   ▼│  │
-├──┼────▼────▼─▼─────▼─▼────▼───▼─────▼─▼─────┼──┤
-│  │   !WELCOME TO MY REACT GAME PROJECT!     │  │
-│  │       [AUTHOR='Noah C Davison']          │  │
-├──┼──────────────────────────────────────────┼──┤
-│  │ First, for some background. I made this >│  │
-│  │> webapp for the Techtonica Full-Stack   >│  │
-├──┼──────────────────────────────────────────┼──┤
-│  │> Dev program. I wanted to build a more  >│  │
-│  │> complex game for my project, but found >│  │
-├──┼──────────────────────────────────────────┼──┤
-│  │> that my abilities only went so far.    >│  │
-│  │> Part of becoming a Dev, I think, is    >│  │
-├──┼──────────────────────────────────────────┼──┤
-│  │> realizing your value, despite limits.  >│  │
-│  │> I instead opted for a Minecraft Skin   >│  │
-├──┼──────────────────────────────────────────┼──┤
-│  │> Editor, since it would still challenge >│  │
-│  │> my abilites and technical knowledge.   >│  │
-├──┼──────────────────────────────────────────┼──┤
-├──┼──────────────────────────────────────────┼──┤
-└──┘                                          └──┘
+
+## ||MINECRAFT||SKIN||EDITOR//DRAW||TOOL||
+### ||AUTHOR||=||NOAH||C||DAVISON||
+--> First, for some *background*. This project was made for the ***Techtonica*** **Full-Stack-Developer** program. This **Milestone Project** is intended to be a game, such as *tic-tac-toe*, and I initially planned on making a super-fleshed-out top-down explorer game that would've been cool. But I've found that *even I have limits*, haha. I opted for something I think will challenge me still, whilst also being relevant. I made a ***Minecraft Skin Editor***, because I've always wanted more features/options for *easy-skin-making*, and perhaps this webapp could even become an image editor someday! -->
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
