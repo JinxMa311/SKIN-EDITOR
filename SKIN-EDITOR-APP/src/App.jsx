@@ -1,3 +1,6 @@
+// src/App.jsx
+import PixelCanvas64 from './components/PixelCanvas64.jsx';
+
 import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
@@ -119,4 +122,14 @@ function App() {
   )
 }
 
-export default App
+//export default App
+
+export default function App() {
+  return (
+    <main className="container py-4">
+      <h1 className="h4 mb-3">Minecraft Skin Painter</h1>
+      <PixelCanvas64 displaySize={512} initialColor="#3b82f6" />
+    </main>
+  );
+}
+
